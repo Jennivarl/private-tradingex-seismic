@@ -37,3 +37,12 @@
 [submodule "gauntlet-aera/lib/forge-std"]
 	path = gauntlet-aera/lib/forge-std
 	url = https://github.com/foundry-rs/forge-std
+[submodule "gauntlet-aera/lib/openzeppelin-contracts"]
+	path = gauntlet-aera/lib/openzeppelin-contracts
+	url = https://github.com/OpenZeppelin/openzeppelin-contracts
+[submodule "gauntlet-aera/lib/solmate"]
+	path = gauntlet-aera/lib/solmate
+	url = https://github.com/transmissions11/solmate
+[submodule "notional-exponent/lib/forge-std"]
+	path = notional-exponent/lib/forge-std
+	url = https://github.com/foundry-rs/forge-std
