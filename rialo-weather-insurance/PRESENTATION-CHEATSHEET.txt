@@ -1,0 +1,91 @@
+================================================================
+  RIALO WEATHER INSURANCE — PRESENTATION CHEAT SHEET
+  (Print this. Keep it next to you during the demo.)
+================================================================
+
+BEFORE YOU START
+─────────────────
+□ Get a FREE API key from openweathermap.org/api
+  (takes 30 seconds, no credit card)
+□ Open frontend/index.html in Chrome
+□ Pick a city that might be rainy RIGHT NOW
+  (check weather.com first — makes the demo real)
+□ Set the threshold LOW (e.g. 5mm) so a real trigger is possible
+□ If it's a dry day everywhere, don't worry — there's a
+  "Simulate Rain Trigger" button that appears automatically
+
+================================================================
+
+WHAT TO SAY (word for word if you need it)
+──────────────────────────────────────────
+
+[Opening — 10 seconds]
+"Most blockchains can't talk to the outside world.
+ If you want live data, you need oracles, keeper bots, relay
+ services — usually 3 separate integrations.
+ On Rialo, the contract just makes an HTTP call. That's it.
+ Let me show you."
+
+[Step 1 — filling in the form]
+"I'm registering a parametric insurance policy.
+ Farmer is in Nairobi. If more than 20mm of rain falls,
+ they get 200 tokens automatically. No insurance company.
+ No claims adjuster. The contract decides."
+
+[Step 2 — clicking the weather check button]
+"Now I trigger the check. Watch what happens.
+ The CONTRACT is calling the OpenWeatherMap API right now.
+ Live data. No oracle sitting in between.
+ This is what makes Rialo different."
+
+[Step 3 — showing the result]
+"Rainfall came back as X mm. Threshold is Y mm.
+ [If triggered]  → Contract sent the payout. Instantly.
+ [If not triggered] → Funds stay safe. I'll simulate a trigger
+                      so you can see the full flow."
+
+[Closing — 15 seconds]
+"What you just saw — on any other L1 — would take:
+ a Chainlink oracle setup, a Keeper bot, a relay contract,
+ and probably a week of debugging.
+ On Rialo I built this in a weekend.
+ That's the pitch. That's why I want to build on Rialo."
+
+================================================================
+
+COMMON QUESTIONS & ANSWERS
+────────────────────────────
+
+Q: Is this real money?
+A: No — this is DevNet. No real tokens. Safe to demo.
+
+Q: What if the weather API is down?
+A: Unlikely, but click "Simulate Rain Trigger" — that's why
+   it's there.
+
+Q: Why not just use Chainlink?
+A: Chainlink is a separate contract + off-chain node network.
+   You pay per request, add latency, and depend on a third
+   party. Rialo bakes the HTTP call into the execution layer.
+   Simpler, cheaper, faster, less to break.
+
+Q: How does Rialo keep the HTTP call trustworthy?
+A: Great question — mention REX (Rialo Extended Execution):
+   confidential, verifiable computation ensures the response
+   can't be manipulated. Privacy and trust built in.
+
+Q: Can this be gamed? (e.g. fake weather data)
+A: You use multiple trusted API sources and the verifiable
+   execution layer. Same answer as above — REX handles it.
+
+================================================================
+
+TIMING GUIDE (for a 5-minute slot)
+─────────────────────────────────────
+00:00 – 00:30  Opening line (above)
+00:30 – 01:30  Fill in form + click "Create Policy" (live)
+01:30 – 03:00  Explain Step 2 + click "Check Weather" (live)
+03:00 – 04:00  Show the result / trigger payout
+04:00 – 05:00  Closing line + take questions
+
+================================================================
